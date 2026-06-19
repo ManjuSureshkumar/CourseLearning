@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webwave</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="about.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="logo">
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search courses">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="livetraining.html">Live Learning</a></li>
+                <li><a href="plan.html">Plans & Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="auth-buttons">
+            <button id="loginBtn" class="login-btn">Log In</button>
+            <button id="signupBtn" class="signup-btn">Sign Up</button>
+        </div>
+
+    </header>
+
+    <!-- ================= LOGIN MODAL ================= -->
+
+    <div class="login-modal" id="loginModal">
+
+    <div class="login-container">
+
+        <span class="close-btn" id="closeBtn">&times;</span>
+
+        <div class="left-panel">
+            <div class="circle circle1"></div>
+            <div class="circle circle2"></div>
+            <div class="circle circle3"></div>
+
+            <div class="image-box">
+
+                <img src="images/Rectangle 69.png" alt="" class="bg-rectangle">
+
+                <img src="images/online.png" alt="" class="login-img">
+
+            </div>
+        </div>
+
+        <div class="right-panel">
+
+            <h2>Log in to continue your learning journey</h2>
+
+            <input type="email" placeholder="Enter email">
+
+            <button class="continue-btn">
+                Continue with Email
+            </button>
+
+            <div class="divider">
+                <span></span>
+                <p>Other Log in Options</p>
+                <span></span>
+            </div>
+
+            <div class="social-icons">
+                <div class="icon">G</div>
+                <div class="icon">f</div>
+                <div class="icon"></div>
+            </div>
+
+            <div class="signup-text">
+                Don't Have an account?
+                <a href="#">Sign Up</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= SIGN-UP MODAL ================= -->
+
+<div class="signup-modal" id="signupModal">
+
+    <div class="signup-container">
+
+        <span class="close-signup">&times;</span>
+
+        <div class="signup-left">
+
+            <div class="circle c1"></div>
+            <div class="circle c2"></div>
+            <div class="circle c3"></div>
+
+            <div class="image-box">
+
+                <img src="images/Rectangle 69.png" alt="" class="bg-rectangle">
+
+                <img src="images/online.png" alt="" class="login-img">
+
+            </div>
+
+        </div>
+
+        <div class="signup-right">
+
+            <h2>Sign in to continue your learning journey</h2>
+
+            <div class="form-group">
+                <label>First Name*</label>
+                <input type="text" placeholder="Enter First Name">
+            </div>
+
+            <div class="form-group">
+                <label>Last Name*</label>
+                <input type="text" placeholder="Enter Last Name">
+            </div>
+
+            <div class="form-group">
+                <label>Email*</label>
+                <input type="email" placeholder="Enter Email">
+            </div>
+
+            <button class="signup-btn">
+                Sign Up
+            </button>
+
+            <div class="login-link">
+                Already have an account?
+                <a href="#">Log In</a>
+            </div>
+
+            <div class="divider">
+                <span></span>
+                <p>Other Sign in Options</p>
+                <span></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <!-- ================= LIVE TRAINING ================= -->
+<section class="live-training">
+
+    <h2>Live Online Classes - Book Your Seat Now</h2>
+
+    <div class="skills-bar">
+        <h3>Trending Skills</h3>
+    </div>
+
+    <div class="training-grid">
+
+        <!-- Card 1 -->
+        <div class="training-card">
+            <div class="image-area">
+                <img src="images/Ellipse7.png" alt="" class="ellipse-img">
+                <img src="images/course5.png" alt="" class="trainer-img">
+            </div>
+
+            <div class="training-content">
+                <h3>Python 45 Days Programme</h3>
+                <h4>Dr. A.V Prabhu</h4>
+                <p>45 days live class</p>
+                <p>Just ₹3000 only</p>
+                <p>Provide material</p>
+                <p class="limited-seats">Limited seats are available</p>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="training-card">
+            <div class="image-area">
+                <img src="images/Ellipse7.png" alt="" class="ellipse-img">
+                <img src="images/girl.png" alt="" class="trainer-img">
+            </div>
+
+            <div class="training-content">
+                <h3>Data Analytics</h3>
+                <h4>Dr.V.S.Anu</h4>
+                <p>90 days live class</p>
+                <p>Just ₹6000 only</p>
+                <p>Provide material</p>
+                <p class="limited-seats">5 seats are available</p>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="training-card">
+            <div class="image-area">
+                <img src="images/Ellipse7.png" alt="" class="ellipse-img">
+                <img src="images/girl.png" alt="" class="trainer-img">
+            </div>
+
+            <div class="training-content">
+                <h3>Data Science</h3>
+                <h4>Dr.V.S.Anu</h4>
+                <p>90 days live class</p>
+                <p>Just ₹6000 only</p>
+                <p>Provide material</p>
+                <p class="limited-seats">5 seats are available</p>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="training-card">
+            <div class="image-area">
+                <img src="images/Ellipse7.png" alt="" class="ellipse-img">
+                <img src="images/course2.png" alt="" class="trainer-img">
+            </div>
+
+            <div class="training-content">
+                <h3>AI 100 days Programme</h3>
+                <h4>Dr.A.V. Priya</h4>
+                <p>100 days live class</p>
+                <p>Just ₹20000 only</p>
+                <p>Provide material and video</p>
+                <p class="limited-seats">3 seats are available</p>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="training-card">
+            <div class="image-area">
+                <img src="images/Ellipse7.png" alt="" class="ellipse-img">
+                <img src="images/course3.png" alt="" class="trainer-img">
+            </div>
+
+            <div class="training-content">
+                <h3>Machine Learning</h3>
+                <h4>Dr. Ravi</h4>
+                <p>75 days live class</p>
+                <p>Just ₹5500 only</p>
+                <p class ="strike">Provide material</p>
+                <p class="limited-seats">Limited seats are available</p>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="training-card">
+            <div class="image-area">
+                <img src="images/Ellipse7.png" alt="" class="ellipse-img">
+                <img src="images/course4.png" alt="" class="trainer-img">
+            </div>
+
+            <div class="training-content">
+                <h3>Cloud Computing</h3>
+                <h4>Mr. Arjun</h4>
+                <p>45 days live class</p>
+                <p>Just ₹3500 only</p>
+                <p>Provide material</p>
+                <p class="limited-seats">Limited seats are available</p>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="training-card">
+            <div class="image-area">
+                <img src="images/Ellipse7.png" alt="" class="ellipse-img">
+                <img src="images/full stack.png" alt="" class="trainer-img">
+            </div>
+
+            <div class="training-content">
+                <h3>Cyber Security</h3>
+                <h4>Mrs. Nisha</h4>
+                <p>50 days live class</p>
+                <p>Just ₹4500 only</p>
+                <p>Provide material</p>
+                <p class="limited-seats">Limited seats are available</p>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="training-card">
+            <div class="image-area">
+                <img src="images/Ellipse7.png" alt="" class="ellipse-img">
+                <img src="images/chatgpt.png" alt="" class="trainer-img">
+            </div>
+
+            <div class="training-content">
+                <h3>Web Development</h3>
+                <h4>Mr. Suresh</h4>
+                <p>60 days live class</p>
+                <p>Just ₹4000 only</p>
+                <p class="strike">Provide material</p>
+                <p class="limited-seats">Limited seats are available</p>
+                <button>Enroll Now</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!* ================= PROFESSIONAL CERTIFICATE ================= *!/>
+
+<section class="certificate-section">
+
+    <div class="section-header">
+        <h2>Professional Certificate Training</h2>
+        <a href="#">View More</a>
+    </div>
+
+    <div class="certificate-grid">
+
+        <div class="certificate-card">
+            <img src="images/bs.jpg" alt="Business">
+            <h3>Business</h3>
+            <p>
+                Developing and selling online courses, lesson plans, and other
+                educational materials. Creating interactive and gamified language
+                learning experiences.
+            </p>
+            <span>Starts on 20th July</span>
+            <button>Book Now</button>
+        </div>
+
+        <div class="certificate-card">
+            <img src="images/cs.jpg" alt="Computer Science">
+            <h3>Computer Science</h3>
+            <p>
+                Learning to code using various languages such as Python,
+                JavaScript and other programming technologies.
+            </p>
+            <span>Starts on 21st July</span>
+            <button>Book Now</button>
+        </div>
+
+        <div class="certificate-card">
+            <img src="images/ds.png" alt="Data Science">
+            <h3>Data Science</h3>
+            <p>
+                Data science helps create customized learning paths by analyzing
+                student performance, learning styles and preferences.
+            </p>
+            <span>Starts on 28th July</span>
+            <button>Book Now</button>
+        </div>
+
+        <div class="certificate-card">
+            <img src="images/it.jpg" alt="Information Technology">
+            <h3>Information Technology</h3>
+            <p>
+                IT education covers core concepts like computer hardware,
+                software, programming, databases and networking.
+            </p>
+            <span>Starts on 5th August</span>
+            <button>Book Now</button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Career Assessment Banner -->
+    <section class="career-banner">
+        <h2>What brings you to WebWave today?</h2>
+
+        <div class="banner-tags">
+            <span>Switch Careers</span>
+            <span>Grow in Current Role</span>
+            <span>Explore New Opportunities</span>
+            <span>Gain Industry Skills</span>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h3>About</h3>
+
+            <a href="#">About us</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact us</a>
+            <a href="#">Blog</a>
+            <a href="#">Investors</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>In-Demand careers</h3>
+
+            <a href="#">Data Scientist</a>
+            <a href="#">Full Stack Developer</a>
+            <a href="#">Cloud Engineer</a>
+            <a href="#">Project Manager</a>
+            <a href="#">Game Developer</a>
+            <a href="#">See all Career Acceletators</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Subjects</h3>
+
+            <a href="#">AI</a>
+            <a href="#">Cloud Computing</a>
+            <a href="#">Code foundations</a>
+            <a href="#">Computer Science</a>
+            <a href="#">Cybersecurity</a>
+            <a href="#">Data analytics</a>
+            <a href="#">Data Science</a>
+            <a href="#">Data Visualizations</a>
+            <a href="#">Developer tools</a>
+            <a href="#">Devops</a>
+            <a href="#">Game Development</a>
+            <a href="#">IT</a>
+            <a href="#">Mobile development</a>
+            <a href="#">Web Development</a>
+            <a href="#">Machine Learning</a>
+            <a href="#">Web Design</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Discover Webwave</h3>
+
+            <a href="#">Get the App</a>
+            <a href="#">Teach on Webwave</a>
+            <a href="#">Plans & Pricing</a>
+            <a href="#">Affiliate</a>
+            <a href="#">Help & Support</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Legal & Accessibility</h3>
+
+            <a href="#">Accessibility Statement</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Sitemap</a>
+            <a href="#">Terms</a>
+        </div>
+
+    </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

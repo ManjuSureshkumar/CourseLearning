@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webwave</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="dataanalyst.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="logo">
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search courses">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="livetraining.html">Live Learning</a></li>
+                <li><a href="plan.html">Plans & Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="auth-buttons">
+            <button id="loginBtn" class="login-btn">Log In</button>
+            <button id="signupBtn" class="signup-btn">Sign Up</button>
+        </div>
+
+    </header>
+
+    <!-- ================= LOGIN MODAL ================= -->
+
+    <div class="login-modal" id="loginModal">
+
+    <div class="login-container">
+
+        <span class="close-btn" id="closeBtn">&times;</span>
+
+        <div class="left-panel">
+            <div class="circle circle1"></div>
+            <div class="circle circle2"></div>
+            <div class="circle circle3"></div>
+
+            <div class="image-box">
+
+                <img src="images/Rectangle 69.png" alt="" class="bg-rectangle">
+
+                <img src="images/online.png" alt="" class="login-img">
+
+            </div>
+        </div>
+
+        <div class="right-panel">
+
+            <h2>Log in to continue your learning journey</h2>
+
+            <input type="email" placeholder="Enter email">
+
+            <button class="continue-btn">
+                Continue with Email
+            </button>
+
+            <div class="divider">
+                <span></span>
+                <p>Other Log in Options</p>
+                <span></span>
+            </div>
+
+            <div class="social-icons">
+                <div class="icon">G</div>
+                <div class="icon">f</div>
+                <div class="icon"></div>
+            </div>
+
+            <div class="signup-text">
+                Don't Have an account?
+                <a href="#">Sign Up</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= SIGN-UP MODAL ================= -->
+
+<div class="signup-modal" id="signupModal">
+
+    <div class="signup-container">
+
+        <span class="close-signup">&times;</span>
+
+        <div class="signup-left">
+
+            <div class="circle c1"></div>
+            <div class="circle c2"></div>
+            <div class="circle c3"></div>
+
+            <div class="image-box">
+
+                <img src="images/Rectangle 69.png" alt="" class="bg-rectangle">
+
+                <img src="images/online.png" alt="" class="login-img">
+
+            </div>
+
+        </div>
+
+        <div class="signup-right">
+
+            <h2>Sign in to continue your learning journey</h2>
+
+            <div class="form-group">
+                <label>First Name*</label>
+                <input type="text" placeholder="Enter First Name">
+            </div>
+
+            <div class="form-group">
+                <label>Last Name*</label>
+                <input type="text" placeholder="Enter Last Name">
+            </div>
+
+            <div class="form-group">
+                <label>Email*</label>
+                <input type="email" placeholder="Enter Email">
+            </div>
+
+            <button class="signup-btn">
+                Sign Up
+            </button>
+
+            <div class="login-link">
+                Already have an account?
+                <a href="#">Log In</a>
+            </div>
+
+            <div class="divider">
+                <span></span>
+                <p>Other Sign in Options</p>
+                <span></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= DATA ANALYST HERO SECTION ================= -->
+<section class="data-analyst-section">
+
+    <!-- Hero Section -->
+    <div class="herodata-container">
+
+        <div class="herodata-content">
+            <div class="herodata-text">
+                <h2>Data Analyst</h2>
+
+                <p>
+                    If you like analyzing data to find insights, creating reports and
+                    visualizations, and working with spreadsheets and databases this
+                    role is for you.A Data Analyst collects, cleans, and interprets data to provide
+                    actionable insights. They use tools like Excel, SQL, and Tableau
+                    to analyze trends and help businesses make data-driven decisions.
+                    <strong>Skills you'll need:</strong>Data Analysis, SQL, Python Programming,
+                    Data Visualization, Microsoft Excel,Statistics, Data Quality, Data Management
+                </p>
+            </div>
+        </div>
+
+       <div class="herodata-image">
+
+            <img src="images/Ellipse 1.png" alt="" class="greendata-ellipse">
+
+            <img src="images/Ellipse 21.png" alt="" class="whitedata-ellipse">
+
+            <img src="images/course1.png" alt="Data Analyst" class="dataanalyst-img">
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- Recommended Credentials -->
+    <div class="credentials">
+
+        <h2>Recommended Credentials</h2>
+
+    <div class="dropdown-container">
+
+        <button class="level-btn" id="dropdownBtn">
+            <span>Beginner</span>
+            <img src="images/Vector (5)-Dropdown.png" class="dropdown-arrow" alt="Dropdown arrow">
+        </button>
+
+        <div class="dropdown-menu" id="dropdownMenu">
+            <div class="dropdown-item active">Beginner</div>
+            <div class="dropdown-item">Intermediate</div>
+            <div class="dropdown-item">Advanced</div>
+        </div>
+
+    </div>
+
+    <!-- Card 1 -->
+        <div class="credential-card">
+
+            <div class="credential-info">
+                <img src="images/Vector (5)-IBM.png" alt="IBM" class="brand-logo">
+
+                <h3>IBM Data Analyst Professional Certificate</h3>
+
+                <p>
+                    <strong>Skills you'll gain:</strong>
+                    SQL, Python Programming,
+                    Data Visualization, Data Analysis
+                </p>
+
+                <div class="rating">
+                    ⭐ <strong>4.7</strong>
+                    <span>(23,206 reviews)</span>
+                </div>
+
+                <div class="duration">
+                    Beginner • 4 months
+                </div>
+
+                <button class="enroll-btn">
+                    Enroll Now
+                </button>
+            </div>
+
+            <div class="course-list" id="courseList">
+
+                <div class="course">
+                    <img src="images/all.jpg" alt="">
+                    <h4>Introduction to Data Analytics</h4>
+                    <span>Course 1 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/canada.png" alt="">
+                    <h4>Excel Basics for Data Analysis</h4>
+                    <span>Course 2 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/chart.png" alt="">
+                    <h4>Data Visualization & Dashboards</h4>
+                    <span>Course 3 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/python20.jpg" alt="">
+                    <h4>Python for Data Science, AI & Development</h4>
+                    <span>Course 4 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/pythonfeature.jpg" alt="">
+                    <h4>Python Project for Data Sciences</h4>
+                    <span>Course 5 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/sql.jpg" alt="">
+                    <h4>Databases and SQL for Data Science with Python</h4>
+                    <span>Course 6 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/python20.jpg" alt="">
+                    <h4>Data Visualization with Python</h4>
+                    <span>Course 7 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/pythonfeature.jpg" alt="">
+                    <h4>Python for Data Science, AI & Development</h4>
+                    <span>Course 8 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/ibm.jpg" alt="">
+                    <h4>IBM Data Analyst Capstone Project</h4>
+                    <span>Course 9 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/genai.png" alt="">
+                    <h4>Generative AI: Enhance your Data Analytics Career</h4>
+                    <span>Course 10 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/interview.jpg" alt="">
+                    <h4>Data Analyst Career Guide and Interview Preparation</h4>
+                    <span>Course 11 of 11</span>
+                </div>
+                
+            </div>   
+            <div class="slider-arrows">
+                <img src="images/Vector (5)-Left.png"
+                    class="arrow-left" alt="Previous slide">
+
+                <img src="images/Vector (5)-Right.png"
+                    class="arrow-right" alt="Next slide">
+            </div>
+            
+        </div>
+
+    
+
+        <!-- Card 2 -->
+        <div class="credential-card">
+
+            <div class="credential-info">
+                <img src="images/Vector (5)-Meta.png" alt="Meta" class="brand-logo">
+
+                <h3>Meta Data Analyst Professional Certificate</h3>
+
+                <p>
+                    <strong>Skills you'll gain:</strong>
+                    SQL, Python Programming,
+                    Pandas, Data Analysis
+                </p>
+
+                <div class="rating">
+                    ⭐ 4.7 (23,206 reviews)
+                </div>
+
+                <div class="duration">
+                    Beginner • 5 months
+                </div>
+
+                <button class="enroll-btn">
+                    Enroll Now
+                </button>
+            </div>
+
+            <div class="course-list">
+
+                <div class="course">
+                    <img src="images/all.jpg" alt="">
+                    <h4>Introduction to Data Analytics</h4>
+                    <span>Course 1 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/canada.png" alt="">
+                    <h4>Excel Basics for Data Analysis</h4>
+                    <span>Course 2 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/chart.png" alt="">
+                    <h4>Data Visualization & Dashboards</h4>
+                    <span>Course 3 of 11</span>
+                </div>
+
+                <div class="course">
+                    <img src="images/python20.jpg" alt="">
+                    <h4>Python for Data Science, AI & Development</h4>
+                    <span>Course 4 of 11</span>
+                </div>
+
+            </div>
+
+        </div>
+
+      <button class="show-more-btn">
+                     Show 5 More
+                </button>
+
+    </div>
+
+    </div>
+
+    </section>  
+
+       <!-- ================= CAREER BANNER ================= -->
+
+    <section class="career-banner">
+        <h2>What brings you to WebWave today?</h2>
+
+        <div class="banner-tags">
+            <span>Switch Careers</span>
+            <span>Grow in Current Role</span>
+            <span>Explore New Opportunities</span>
+            <span>Gain Industry Skills</span>
+        </div>
+    </section>
+
+
+    <div class="enroll-popup" id="enrollPopup">
+
+    <div class="popup-content">
+
+        <div class="popup-header">
+            <h2>Enroll in this 11-course Professional Certificate</h2>
+        </div>
+
+        <div class="popup-body">
+
+            <div class="left-section">
+
+                <p class="popup-desc">
+                    Introduction to Data Analytics is a 11-course Professional
+                    Certificate. This Professional Certificate includes:
+                </p>
+
+                <ul class="benefits-list">
+                    <li>Unlimited access to all 11 courses</li>
+                    <li>Shareable certificate of completion from IBM</li>
+                    <li>EMI payment options</li>
+                    <li>14 day refund period</li>
+                </ul>
+
+            </div>
+
+            <div class="divider-line"></div>
+
+            <div class="right-section">
+
+                <h3>How much time do you need to finish?</h3>
+
+                <div class="month-options">
+
+                    <button>1 Month</button>
+
+                    <button class="active">
+                        3 Month
+                    </button>
+
+                    <button>6 Month</button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="price-box">
+
+            <div class="study-time">
+                Estimated study time<br>
+                <strong>13 hours/week</strong>
+            </div>
+
+            <div class="price">
+                ₹2,806/month<br>
+                <strong>Total ₹8,418</strong>
+            </div>
+
+        </div>
+
+        <div class="popup-buttons">
+
+            <button class="cancel-btn" id="closePopup">
+                Cancel
+            </button>
+
+            <button class="continue-btn" id="continueBtn">
+                Continue
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CHECKOUT POPUP -->
+
+<div class="checkout-popup" id="checkoutPopup">
+
+    <div class="checkout-container">
+
+        <div class="checkout-left">
+
+            <h2>Checkout</h2>
+            <p>All fields are required</p>
+
+            <div class="payment-methods">
+
+                <img src="images/PayPal.png" alt="PayPal">
+                <img src="images/NetBanking.png" alt="MasterCard">
+                <img src="images/Visa.png" alt="Visa">
+                <img src="images/UPI.jpg" alt="RuPay">
+
+            </div>
+
+            <div class="checkout-buttons">
+
+                <button class="cancel-payment" id="closeCheckout">
+                    Cancel
+                </button>
+
+                <button class="confirm-payment">
+                    Make Payment
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="checkout-right">
+
+            <h3>
+                IBM Data Analyst Professional Certificate by IBM
+            </h3>
+
+            <a href="#" class="remove-cart">
+                Remove from Cart
+            </a>
+
+            <hr>
+
+            <div class="price-row">
+                <span>3 Months of Access:</span>
+                <span>₹8,418</span>
+            </div>
+
+            <div class="price-row total">
+                <span>Total:</span>
+                <span>₹8,418</span>
+            </div>
+
+            <button class="pay-btn">
+                Pay
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="success-popup" id="successPopup">
+
+    <div class="success-box">
+
+        <div class="circle-bg circle1"></div>
+        <div class="circle-bg circle2"></div>
+        <div class="circle-bg circle3"></div>
+
+        <h2>Thank you for choosing us</h2>
+
+        <div class="success-icon">
+            ✓
+        </div>
+
+        <p class="success-text">
+            Congrats! Start your new learning with us
+        </p>
+
+        <p class="success-text">
+            Material and meeting link will be sent to your personal email
+        </p>
+
+        <p class="success-date">
+            Your class will start at Jul 28th, 2025
+        </p>
+
+        <button class="done-btn" id="doneBtn">
+            Done
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h3>About</h3>
+
+            <a href="#">About us</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact us</a>
+            <a href="#">Blog</a>
+            <a href="#">Investors</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>In-Demand careers</h3>
+
+            <a href="#">Data Scientist</a>
+            <a href="#">Full Stack Developer</a>
+            <a href="#">Cloud Engineer</a>
+            <a href="#">Project Manager</a>
+            <a href="#">Game Developer</a>
+            <a href="#">See all Career Acceletators</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Subjects</h3>
+
+            <a href="#">AI</a>
+            <a href="#">Cloud Computing</a>
+            <a href="#">Code foundations</a>
+            <a href="#">Computer Science</a>
+            <a href="#">Cybersecurity</a>
+            <a href="#">Data analytics</a>
+            <a href="#">Data Science</a>
+            <a href="#">Data Visualizations</a>
+            <a href="#">Developer tools</a>
+            <a href="#">Devops</a>
+            <a href="#">Game Development</a>
+            <a href="#">IT</a>
+            <a href="#">Mobile development</a>
+            <a href="#">Web Development</a>
+            <a href="#">Machine Learning</a>
+            <a href="#">Web Design</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Discover Webwave</h3>
+
+            <a href="#">Get the App</a>
+            <a href="#">Teach on Webwave</a>
+            <a href="#">Plans & Pricing</a>
+            <a href="#">Affiliate</a>
+            <a href="#">Help & Support</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Legal & Accessibility</h3>
+
+            <a href="#">Accessibility Statement</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Sitemap</a>
+            <a href="#">Terms</a>
+        </div>
+
+    </div>
+
+</footer>
+<script src="script.js"></script>
+
+<!-- ================= ENROLL POPUP MODAL================ -->
+
+
+
+</body>
+</html>

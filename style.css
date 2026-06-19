@@ -1,0 +1,307 @@
+.data-analyst-section{
+    width:100%;
+    padding:20px 50px;
+}
+
+/* HERO */
+
+.hero-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    margin-bottom:40px;
+}
+
+.hero-content{
+    width:680px;
+    height:320px;
+    position:relative;
+}
+
+.hero-text{
+    width:100%;
+    height:100%;
+    background:#0064A7;
+    color:#fff;
+    padding:30px 70px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    clip-path:polygon(
+        0 0,
+        100% 0,
+        78% 50%,
+        100% 100%,
+        0 100%,
+        0 0
+    );
+}
+
+.hero-text h2{
+    font-size:25px;
+    font-weight:900;
+    margin-bottom:25px;
+    line-height:25px;
+}
+
+.hero-text p{
+    font-size:16px;
+    font-weight:700;
+    line-height:25px;
+    letter-spacing:0.03em;
+    max-width:491px;
+    margin:0;
+}
+
+.hero-text p{
+    font-family:'Montserrat',sans-serif;
+    font-weight:700;
+    font-size:16px;
+    line-height:25px;
+    letter-spacing:0.03em;
+    color:#FFFFFF;
+    width:100%;
+    margin:0;
+}
+
+.hero-image{
+    position:relative;
+    width:640px;
+    height:550px;
+}
+
+/* Green ellipse */
+.green-ellipse{
+    position:absolute;
+    width:420px;
+    height:420px;
+    left:40px;
+    top:120px;
+    z-index:1;
+}
+
+/* White ellipse */
+.white-ellipse{
+    position:absolute;
+    width:420px;
+    height:420px;
+    left:120px;
+    top:70px;
+    z-index:0;
+}
+
+/* Person image */
+.analyst-img{
+    position:absolute;
+    width:565px;
+    height:534px;
+    object-fit:contain;
+    left:20px;
+    top:0;
+    z-index:2;
+}
+hr{
+    margin:40px 0;
+}
+
+/* CREDENTIALS */
+
+/* ================= CREDENTIALS ================= */
+
+.credentials{
+    width:100%;
+    margin-top:20px;
+}
+
+.credentials h2{
+    font-size:30px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.credential-card{
+    width:100%;
+    max-width:1324px;
+    min-height:330px;
+
+    border:1px solid #000;
+    border-radius:20px;
+
+    padding:20px 25px;
+    margin-bottom:30px;
+
+    display:flex;
+    align-items:flex-start;
+    gap:50px;
+
+    background:#fff;
+}
+
+/* LEFT PANEL */
+
+.credential-info{
+    width:420px;
+    flex-shrink:0;
+}
+
+.brand{
+    display:block;
+    color:#0064A7;
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.credential-info h3{
+    font-size:20px;
+    line-height:25px;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.credential-info p{
+    font-size:18px;
+    line-height:25px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.rating{
+    display:flex;
+    align-items:center;
+    gap:6px;
+
+    margin-top:15px;
+    font-size:16px;
+}
+
+.rating strong{
+    font-weight:700;
+}
+
+.rating span{
+    color:#555;
+}
+
+.duration{
+    margin-top:10px;
+    font-size:16px;
+}
+
+.enroll-btn{
+    width:210px;
+    height:38px;
+
+    background:#167C41;
+    color:#fff;
+
+    border:none;
+    border-radius:25px;
+
+    font-size:18px;
+    font-weight:700;
+
+    margin-top:20px;
+    cursor:pointer;
+}
+
+/* RIGHT PANEL */
+
+.course-list{
+    flex:1;
+
+    display:flex;
+    gap:24px;
+
+    overflow-x:auto;
+    overflow-y:hidden;
+
+    padding-bottom:5px;
+}
+
+.course-list::-webkit-scrollbar{
+    display:none;
+}
+
+.course{
+    width:171px;
+    flex-shrink:0;
+}
+
+.course img{
+    width:171px;
+    height:116px;
+    object-fit:cover;
+}
+
+.course h4{
+    font-size:16px;
+    line-height:25px;
+    font-weight:600;
+
+    margin-top:12px;
+    min-height:75px;
+}
+
+.course span{
+    display:block;
+
+    margin-top:10px;
+
+    font-size:16px;
+    font-weight:600;
+
+    color:rgba(0,0,0,.6);
+}
+
+.show-more{
+    background:#167C41;
+    color:#fff;
+    border:none;
+    padding:12px 35px;
+    border-radius:25px;
+    font-size:18px;
+    font-weight:700;
+    margin:10px 0 40px;
+}
+
+/* CAREER BOX */
+
+.career-box{
+    background:#2ECC71;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.career-box h2{
+    margin-bottom:30px;
+}
+
+.career-options{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.career-options button{
+    padding:8px 15px;
+    border:1px solid #000;
+    background:#fff;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.rating strong{
+    font-weight:700;
+}
+
+.rating span{
+    color:#555;
+    margin-left:5px;
+}

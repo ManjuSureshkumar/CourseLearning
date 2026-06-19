@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webwave</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="courses.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="logo">
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search courses">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="livetraining.html">Live Learning</a></li>
+                <li><a href="plan.html">Plans & Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="auth-buttons">
+            <button id="loginBtn" class="login-btn">Log In</button>
+            <button id="signupBtn" class="signup-btn">Sign Up</button>
+        </div>
+
+    </header>
+
+    <!-- ================= LOGIN MODAL ================= -->
+
+    <div class="login-modal" id="loginModal">
+
+    <div class="login-container">
+
+        <span class="close-btn" id="closeBtn">&times;</span>
+
+        <div class="left-panel">
+            <div class="circle circle1"></div>
+            <div class="circle circle2"></div>
+            <div class="circle circle3"></div>
+
+            <div class="image-box">
+
+                <img src="images/Rectangle 69.png" alt="" class="bg-rectangle">
+
+                <img src="images/online.png" alt="" class="login-img">
+
+            </div>
+        </div>
+
+        <div class="right-panel">
+
+            <h2>Log in to continue your learning journey</h2>
+
+            <input type="email" placeholder="Enter email">
+
+            <button class="continue-btn">
+                Continue with Email
+            </button>
+
+            <div class="divider">
+                <span></span>
+                <p>Other Log in Options</p>
+                <span></span>
+            </div>
+
+            <div class="social-icons">
+                <div class="icon">G</div>
+                <div class="icon">f</div>
+                <div class="icon"></div>
+            </div>
+
+            <div class="signup-text">
+                Don't Have an account?
+                <a href="#">Sign Up</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= SIGN-UP MODAL ================= -->
+
+<div class="signup-modal" id="signupModal">
+
+    <div class="signup-container">
+
+        <span class="close-signup">&times;</span>
+
+        <div class="signup-left">
+
+            <div class="circle c1"></div>
+            <div class="circle c2"></div>
+            <div class="circle c3"></div>
+
+            <div class="image-box">
+
+                <img src="images/Rectangle 69.png" alt="" class="bg-rectangle">
+
+                <img src="images/online.png" alt="" class="login-img">
+
+            </div>
+
+        </div>
+
+        <div class="signup-right">
+
+            <h2>Sign in to continue your learning journey</h2>
+
+            <div class="form-group">
+                <label>First Name*</label>
+                <input type="text" placeholder="Enter First Name">
+            </div>
+
+            <div class="form-group">
+                <label>Last Name*</label>
+                <input type="text" placeholder="Enter Last Name">
+            </div>
+
+            <div class="form-group">
+                <label>Email*</label>
+                <input type="email" placeholder="Enter Email">
+            </div>
+
+            <button class="signup-btn">
+                Sign Up
+            </button>
+
+            <div class="login-link">
+                Already have an account?
+                <a href="#">Log In</a>
+            </div>
+
+            <div class="divider">
+                <span></span>
+                <p>Other Sign in Options</p>
+                <span></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= EXPLORE ROLES SECTION ================= -->
+
+    <section class="explore-roles">
+
+    <h2>Explore roles</h2>
+
+    <p class="subtitle">
+        Advance in your career with recognized credentials across levels.
+        Choose from 60 roles.
+    </p>
+
+    <!-- Filters -->
+    <div class="role-filter">
+
+        <button class="beginner-btn">
+            Beginner
+            <span>▼</span>
+        </button>
+
+        <div class="divider"></div>
+
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Business</button>
+        <button class="filter-btn">Sales & Marketing</button>
+        <button class="filter-btn">Data Analytics</button>
+        <button class="filter-btn">Data Science</button>
+        <button class="filter-btn">Healthcare</button>
+
+    </div>
+
+    <!-- Cards Row 1 -->
+    <div class="cards-grid">
+
+        <div class="career-card">
+            <div class="card-image blue">
+                <img src="images/course1.png" alt="">
+            </div>
+
+            <h3>Data Analyst</h3>
+
+            <p>
+                A Data Analyst collects, cleans, and interprets data to provide actionable insights.
+                They use tools like Excel, SQL, and Tableau to analyze trends and help businesses
+                make data-driven decisions.
+            </p>
+
+            <h4>If you like :</h4>
+
+            <p>
+                Analyzing data to find insights, creating reports and visualizations, and working with spreadsheets and databases this role is for you.
+            </p>
+
+            <div class="salary">
+                ₹301,502 median salary<br>
+                23,576 jobs available
+            </div>
+
+            <h4>Credentials</h4>
+
+            <a href="dataanalyst.html">IBM data analyst</a>
+            <a href="#">Meta data analyst</a>
+            <a href="#">+5 more</a>
+        </div>
+
+        <!-- Cards Row 2 -->
+        <div class="career-card">
+            <div class="card-image green">
+                <img src="images/course2.png" alt="">
+            </div>
+
+            <h3>Project Manager</h3>
+
+            <p>
+                A Project Manager plans, coordinates, and delivers projects on time and within budget. They manage resources, risks, and stakeholder communication to ensure successful project outcomes.
+            </p>
+
+            <h4>If you like :</h4>
+
+            <p>
+                Planning and executing projects, managing resources and timelines, and communicating with stakeholders this role is for you.
+            </p>
+
+            <div class="salary">
+                ₹301,502 median salary<br>
+                23,576 jobs available
+            </div>
+
+            <h4>Credentials</h4>
+
+            <a href="#">Google project management</a>
+            <a href="#">Microsoft project management</a>
+            <a href="#">+5 more</a>
+        </div>
+
+        <!-- Cards Row 3 -->
+        <div class="career-card">
+            <div class="card-image blue">
+                <img src="images/course3.png" alt="">
+            </div>
+
+            <h3>Graphic Designer</h3>
+
+            <p>
+                A Graphic Designer creates visual concepts to communicate ideas that inspire, inform, or captivate consumers. They use software like Adobe Illustrator and Photoshop to design web graphics, advertisements.
+            </p>
+
+            <h4>If you like :</h4>
+
+            <p>
+               Creating visually appealing designs, using advanced design software, and collaborating with other creatives this role is for you.
+            </p>
+
+            <div class="salary">
+                ₹301,502 median salary<br>
+                23,576 jobs available
+            </div>
+
+            <h4>Credentials</h4>
+
+            <a href="#">Adobe graphic designer</a>
+            <a href="#">Graphic design</a>
+            <a href="#">+5 more</a>
+        </div>
+
+    </div>
+
+    <!-- Cards Row 2 -->
+    <div class="cards-grid">
+
+        <div class="career-card">
+            <div class="card-image green">
+                <img src="images/course4.png" alt="">
+            </div>
+
+            <h3>Data Scientist</h3>
+
+            <p>
+                A Data Scientist analyzes large datasets to uncover insights and solve complex problems. They apply statistical methods, machine learning, and data visualization tools to inform business strategies and decisions.
+            </p>
+
+            <h4>If you like :</h4>
+
+            <p>
+                Analyzing complex datasets, developing machine learning models, and solving statistical problems this role is for you.
+            </p>
+
+            <div class="salary">
+                ₹301,502 median salary<br>
+                23,576 jobs available
+            </div>
+
+            <h4>Credentials</h4>
+
+            <a href="#">IBM data science</a>
+            <a href="#">Meta data science</a>
+            <a href="#">+5 more</a>
+        </div>
+
+        <div class="career-card">
+            <div class="card-image blue">
+                <img src="images/course5.png" alt="">
+            </div>
+
+            <h3>Digital Marketing Specialist</h3>
+
+            <p>
+                A  Digital Marketing Specialist creates and manages online campaigns to drive engagement and conversions. They optimize SEO, SEM, and social media strategies using analytics tools like Google Analytics.
+           </p>
+
+            <h4>If you like :</h4>
+
+            <p>
+                Creating online marketing campaigns, analyzing digital data, and driving customer engagement this role is for you.
+            </p>
+
+            <div class="salary">
+                ₹301,502 median salary<br>
+                23,576 jobs available
+            </div>
+
+            <h4>Credentials</h4>
+
+            <a href="#">Google digital marketing specialist</a>
+            <a href="#">IBM digital marketing and growth hacking</a>
+            <a href="#">+5 more</a>
+        </div>
+
+        <div class="career-card">
+            <div class="card-image green">
+                <img src="images/course1.png" alt="">
+            </div>
+
+            <h3>Machine Learning Engineer</h3>
+
+            <p>
+                A Machine Learning Engineer builds and optimizes algorithms that enable computers to learn from data. They work with large datasets, develop models, and apply techniques.
+            </p>
+
+            <h4>If you like :</h4>
+
+            <p>
+                Developing machine learning models, working with large datasets, and coding in python or r this role is for you.
+            </p>
+
+            <div class="salary">
+                ₹301,502 median salary<br>
+                23,576 jobs available
+            </div>
+
+            <h4>Credentials</h4>
+
+            <a href="#">Machine learning</a>
+            <a href="#">AI agent developer</a>
+            <a href="#">+5 more</a>
+        </div>
+
+    </div>
+
+    <button class="show-more-btn">Show More</button>
+
+    </section>
+
+    <!-- ================= CAREER BANNER ================= -->
+
+    <section class="career-banner">
+        <h2>What brings you to WebWave today?</h2>
+
+        <div class="banner-tags">
+            <span>Switch Careers</span>
+            <span>Grow in Current Role</span>
+            <span>Explore New Opportunities</span>
+            <span>Gain Industry Skills</span>
+        </div>
+    </section>
+
+    <!-- ================= RESOURCES ================= -->
+
+    <section class="resources">
+        <div class="container">
+
+            <h2>Career Resources</h2>
+
+            <div class="resource-filters">
+                <button class="resource-btn active">General</button>
+                <button class="resource-btn">IT</button>
+                <button class="resource-btn">Data Science</button>
+                <button class="resource-btn">Project Management</button>
+            </div>
+
+            <div class="resource-grid">
+
+                <div class="resource-card">
+                    <h3>What Does a Data Analyst Do? Your 2025 Career Guide</h3>
+                    <p>
+                        A data analyst gathers, cleans, and studies data sets to help solve problems. Here's how you can start on a path to become one.Data analysts work in many industries, including business, finance, criminal justice, science, medicine, and government.
+                    </p>
+                    <span>May 31, 2025</span>
+                </div>
+
+                <div class="resource-card">
+                    <h3>What Is a Project Manager? A Career Guide</h3>
+                    <p>
+                        Discover the key skills, salary expectations, qualifications, and compelling reasons to pursue a dynamic and versatile career in project management.
+                    </p>
+                    <span>May 31, 2025</span>
+                </div>
+
+                <div class="resource-card">
+                    <h3>What Does a Web Developer Do?</h3>
+                    <p>
+                        Learn more about web developers' critical role in the tech industry and how you can get started creating layouts, understanding color theory, and using web design software.
+                    </p>
+                    <span>May 31, 2025</span>
+                </div>
+
+                <div class="resource-card">
+                    <h3>What Does a UX Designer Do?</h3>
+                    <p>
+                        Learn what user experience (UX) design entails, the essential skills needed, and the tasks of a UX designer. This article provides a comprehensive guide to a career in UX design, highlighting popular roles and offering steps to build a strong foundation.
+                    </p>
+                    <span>May 31, 2025</span>
+                </div>
+
+            </div>
+
+        </div>
+        <br>
+        <br>
+        <button class="show-more-btn-blue">Show More</button>
+    
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h3>About</h3>
+
+            <a href="#">About us</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact us</a>
+            <a href="#">Blog</a>
+            <a href="#">Investors</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>In-Demand careers</h3>
+
+            <a href="#">Data Scientist</a>
+            <a href="#">Full Stack Developer</a>
+            <a href="#">Cloud Engineer</a>
+            <a href="#">Project Manager</a>
+            <a href="#">Game Developer</a>
+            <a href="#">See all Career Acceletators</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Subjects</h3>
+
+            <a href="#">AI</a>
+            <a href="#">Cloud Computing</a>
+            <a href="#">Code foundations</a>
+            <a href="#">Computer Science</a>
+            <a href="#">Cybersecurity</a>
+            <a href="#">Data analytics</a>
+            <a href="#">Data Science</a>
+            <a href="#">Data Visualizations</a>
+            <a href="#">Developer tools</a>
+            <a href="#">Devops</a>
+            <a href="#">Game Development</a>
+            <a href="#">IT</a>
+            <a href="#">Mobile development</a>
+            <a href="#">Web Development</a>
+            <a href="#">Machine Learning</a>
+            <a href="#">Web Design</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Discover Webwave</h3>
+
+            <a href="#">Get the App</a>
+            <a href="#">Teach on Webwave</a>
+            <a href="#">Plans & Pricing</a>
+            <a href="#">Affiliate</a>
+            <a href="#">Help & Support</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Legal & Accessibility</h3>
+
+            <a href="#">Accessibility Statement</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Sitemap</a>
+            <a href="#">Terms</a>
+        </div>
+
+    </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

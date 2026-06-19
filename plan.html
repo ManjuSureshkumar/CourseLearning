@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webwave</title>
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="about.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="images/logo.png" alt="logo">
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search courses">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="livetraining.html">Live Learning</a></li>
+                <li><a href="plan.html">Plans & Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="auth-buttons">
+            <button id="loginBtn" class="login-btn">Log In</button>
+            <button id="signupBtn" class="signup-btn">Sign Up</button>
+        </div>
+
+    </header>
+
+    <!-- ================= LOGIN MODAL ================= -->
+
+    <div class="login-modal" id="loginModal">
+
+    <div class="login-container">
+
+        <span class="close-btn" id="closeBtn">&times;</span>
+
+        <div class="left-panel">
+            <div class="circle circle1"></div>
+            <div class="circle circle2"></div>
+            <div class="circle circle3"></div>
+
+            <div class="image-box">
+
+                <img src="images/Rectangle 69.png" alt="" class="bg-rectangle">
+
+                <img src="images/online.png" alt="" class="login-img">
+
+            </div>
+        </div>
+
+        <div class="right-panel">
+
+            <h2>Log in to continue your learning journey</h2>
+
+            <input type="email" placeholder="Enter email">
+
+            <button class="continue-btn">
+                Continue with Email
+            </button>
+
+            <div class="divider">
+                <span></span>
+                <p>Other Log in Options</p>
+                <span></span>
+            </div>
+
+            <div class="social-icons">
+                <div class="icon">G</div>
+                <div class="icon">f</div>
+                <div class="icon"></div>
+            </div>
+
+            <div class="signup-text">
+                Don't Have an account?
+                <a href="#">Sign Up</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= SIGN-UP MODAL ================= -->
+
+<div class="signup-modal" id="signupModal">
+
+    <div class="signup-container">
+
+        <span class="close-signup">&times;</span>
+
+        <div class="signup-left">
+
+            <div class="circle c1"></div>
+            <div class="circle c2"></div>
+            <div class="circle c3"></div>
+
+            <div class="image-box">
+
+                <img src="images/Rectangle 69.png" alt="" class="bg-rectangle">
+
+                <img src="images/online.png" alt="" class="login-img">
+
+            </div>
+
+        </div>
+
+        <div class="signup-right">
+
+            <h2>Sign in to continue your learning journey</h2>
+
+            <div class="form-group">
+                <label>First Name*</label>
+                <input type="text" placeholder="Enter First Name">
+            </div>
+
+            <div class="form-group">
+                <label>Last Name*</label>
+                <input type="text" placeholder="Enter Last Name">
+            </div>
+
+            <div class="form-group">
+                <label>Email*</label>
+                <input type="email" placeholder="Enter Email">
+            </div>
+
+            <button class="signup-btn">
+                Sign Up
+            </button>
+
+            <div class="login-link">
+                Already have an account?
+                <a href="#">Log In</a>
+            </div>
+
+            <div class="divider">
+                <span></span>
+                <p>Other Sign in Options</p>
+                <span></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= PLANS SECTION ================= -->
+
+<section class="plans-section">
+
+    <div class="plans-header">
+        <h2>Choose a plan for success</h2>
+        <p>
+            Don't want to buy courses one by one? Pick a plan to help you,
+            your team, or your organization achieve outcomes faster.
+        </p>
+    </div>
+
+    <div class="plans-container">
+
+        <!-- Personal Plan -->
+        <div class="planprice-card">
+
+            <div class="planprice-header-card">
+                <h3>Personal Plan</h3>
+                <p>For you</p>
+
+                <div class="users">
+                    <img src="images/Vector (1).png" alt="User"> Individuals
+                </div>
+            </div>
+
+            <div class="planprice-content">
+
+                <p class="price">
+                    Starting at ₹500 per month<br>
+                    Billed monthly or annually. Cancel anytime.
+                </p>
+
+                <button class="planprice-btn">
+                    Start Subscription
+                </button>
+
+                <ul class="features">
+                    <li><img src="images/Vector (2).png" alt="">Access to 26,000+ top courses</li>
+                    <li><img src="images/Vector (2).png" alt="">Certification prep</li>
+                    <li><img src="images/Vector (2).png" alt="">Goal-focused recommendations</li>
+                    <li><img src="images/Vector (2).png" alt="">AI-powered coding exercises</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Team Plan -->
+        <div class="planprice-card">
+
+            <div class="planprice-header-card">
+                <h3>Team Plan</h3>
+                <p>For your team</p>
+
+                <div class="users">
+                    <img src="images/Vector (3).png" alt="User"> 2 to 20 People
+                </div>
+            </div>
+
+            <div class="planprice-content">
+
+                <p class="price">
+                    ₹2,000 a month per user<br>
+                    Billed annually. Cancel anytime.
+                </p>
+
+                <button class="planprice-btn">
+                    Start Subscription
+                </button>
+
+                <ul class="features">
+                    <li><img src="images/Vector (2).png" alt="">Access to 13,000+ top courses</li>
+                    <li><img src="images/Vector (2).png" alt="">Certification prep</li>
+                    <li><img src="images/Vector (2).png" alt="">Goal-focused recommendations</li>
+                    <li><img src="images/Vector (2).png" alt="">AI-powered coding exercises</li>
+                    <li><img src="images/Vector (2).png" alt="">Analytics and adoption reports</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Enterprise Plan -->
+        <div class="planprice-card">
+
+            <div class="planprice-header-card">
+                <h3>Enterprise Plan</h3>
+                <p>For your whole organization</p>
+
+                <div class="users">
+                    <img src="images/Vector (4).png" alt=""> More than 20 People
+                </div>
+            </div>
+
+            <div class="planprice-content">
+
+                <p class="price">
+                    Contact sales for pricing.
+                </p>
+
+                <button class="planprice-btn">
+                    Request a Demo
+                </button>
+
+                <ul class="features">
+                    <li><img src="images/Vector (2).png" alt="">Access to 30,000+ top courses</li>
+                    <li><img src="images/Vector (2).png" alt="">Certification prep</li>
+                    <li><img src="images/Vector (2).png" alt="">Goal-focused recommendations</li>
+                    <li><img src="images/Vector (2).png" alt="">AI-powered coding exercises</li>
+                    <li><img src="images/Vector (2).png" alt="">Advanced analytics and insights</li>
+                    <li><img src="images/Vector (2).png" alt="">Dedicated customer success team</li>
+                    <li><img src="images/Vector (2).png" alt="">International course collection featuring 15 languages</li>
+                    <li><img src="images/Vector (2).png" alt="">Customizable content</li>
+                    <li><img src="images/Vector (2).png" alt="">Hands-on tech training with add on</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TRUSTED LOGOS ================= -->
+
+<section class="trusted-section">
+
+    <h2>
+        Trusted by over 16,000 companies and millions of learners around the world
+    </h2>
+
+    <div class="trusted-logos">
+
+        <div class="logo-box">
+            <img src="images/samsung.png" alt="Company 1">
+        </div>
+
+        <div class="logo-box">
+            <img src="images/cisco.png" alt="Company 2">
+        </div>
+
+        <div class="logo-box">
+            <img src="images/Ericsson.png" alt="Company 3">
+        </div>
+
+        <div class="logo-box">
+            <img src="images/PG.png" alt="Company 4">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonials">
+
+    <div class="testimonial-heading">
+        <h2>See what others are achieving through learning</h2>
+    </div>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+
+            <div class="user-info">
+                <div class="avatar">DS</div>
+                <h4>Diksha</h4>
+            </div>
+
+            <p>
+                Because of this course I was able
+                to clear my two interviews.
+                Thanks for making such wonderful
+                content.
+            </p>
+
+            <a href="#">View this Java course</a>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="user-info">
+                <div class="avatar">S</div>
+                <h4>Sneka</h4>
+            </div>
+
+            <p>
+                I would highly recommend this Web
+                Development Bootcamp to anyone
+                interested in pursuing a career.
+            </p>
+
+            <a href="#">View this Web Development </a>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="user-info">
+                <div class="avatar">AK</div>
+                <h4>Arunkumar</h4>
+            </div>
+
+            <p>
+                Today, I am a software developer,
+                and I credit a significant part
+                of my success to this course.
+            </p>
+
+            <a href="#">View this Java course</a>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <div class="user-info">
+                <div class="avatar">S</div>
+                <h4>Suriya</h4>
+            </div>
+
+            <p>
+                This course helped me transition
+                from frontend developer to
+                full stack engineer.
+            </p>
+
+            <a href="#">View this Full Stack Course</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq-section">
+
+    <h2>Frequently asked question</h2>
+
+    <div class="faq-container">
+
+        <div class="faq-card">
+            <h3>How are courses selected for the plans?</h3>
+
+            <p>
+                Each course included in our plans is curated from the
+                250,000+ courses in our overall catalog. Our content experts
+                use insights from 80 million learners to identify top-rated,
+                relevant courses on the most sought-after professional topics
+                as well as a selection of personal development topics.
+            </p>
+        </div>
+
+        <div class="faq-card">
+            <h3>How is personal plan different from buying a course?</h3>
+
+            <p>
+                With Personal Plan, your learning opportunities are endless.
+                You'll gain monthly access to top-rated courses, coding
+                exercises, and practice tests in a variety of professional
+                and personal development categories. You can learn one skill
+                or multiple skills at once.
+            </p>
+        </div>
+
+        <div class="faq-card">
+            <h3>What languages does enterprise plan have content for?</h3>
+
+            <p>
+                Enterprise Plan includes our international collection of
+                original-language content in 16 languages, including English,
+                Spanish, Portuguese, French, Italian, German, Indonesian,
+                Japanese, Korean, Polish, Russian, Turkish, Arabic, Hindi,
+                Vietnamese, and simplified and traditional Chinese.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h3>About</h3>
+
+            <a href="#">About us</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact us</a>
+            <a href="#">Blog</a>
+            <a href="#">Investors</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>In-Demand careers</h3>
+
+            <a href="#">Data Scientist</a>
+            <a href="#">Full Stack Developer</a>
+            <a href="#">Cloud Engineer</a>
+            <a href="#">Project Manager</a>
+            <a href="#">Game Developer</a>
+            <a href="#">See all Career Acceletators</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Subjects</h3>
+
+            <a href="#">AI</a>
+            <a href="#">Cloud Computing</a>
+            <a href="#">Code foundations</a>
+            <a href="#">Computer Science</a>
+            <a href="#">Cybersecurity</a>
+            <a href="#">Data analytics</a>
+            <a href="#">Data Science</a>
+            <a href="#">Data Visualizations</a>
+            <a href="#">Developer tools</a>
+            <a href="#">Devops</a>
+            <a href="#">Game Development</a>
+            <a href="#">IT</a>
+            <a href="#">Mobile development</a>
+            <a href="#">Web Development</a>
+            <a href="#">Machine Learning</a>
+            <a href="#">Web Design</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Discover Webwave</h3>
+
+            <a href="#">Get the App</a>
+            <a href="#">Teach on Webwave</a>
+            <a href="#">Plans & Pricing</a>
+            <a href="#">Affiliate</a>
+            <a href="#">Help & Support</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Legal & Accessibility</h3>
+
+            <a href="#">Accessibility Statement</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Sitemap</a>
+            <a href="#">Terms</a>
+        </div>
+
+    </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

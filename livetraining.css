@@ -1,0 +1,252 @@
+
+/* ================= LIVE TRAINING ================= */
+
+.live-training{
+    width:95%;
+    max-width:1400px;
+    margin:40px auto;
+}
+
+.live-training h2{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.skills-bar{
+    background:#167C41;
+    border-radius:25px;
+    padding:22px;
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.skills-bar h3{
+    color:#fff;
+    font-size:24px;
+    font-weight:900;
+}
+
+/* ================= GRID ================= */
+
+.training-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 315px);
+    justify-content:center;
+    gap:40px 30px;
+}
+
+/* ================= CARD ================= */
+
+.training-card{
+    width:330px;
+    background:#fff;
+    border:1px solid #000;
+    border-radius:25px;
+    position:relative;
+    overflow:hidden;
+    padding-top:155px;
+}
+
+.training-content{
+    padding:12px 18px 20px;
+}
+
+.training-content h3{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:8px;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+}
+
+.training-content h4{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+.training-content p{
+    font-size:18px;
+    font-weight:400;
+    line-height:22px;
+    margin-bottom:6px;
+}
+
+.limited-seats{
+    color:rgba(0,0,0,0.5);
+    margin-top:8px;
+}
+
+.training-content button{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:144px;
+    height:43px;
+    background:#167C41;
+    border:none;
+    border-radius:25px;
+    color:#fff;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+    margin:15px auto 0;
+    transition:.3s;
+}
+
+.training-content button:hover{
+    background:white;
+    border:#000 1px solid;
+    color:#000;
+    transition:.3s;
+}
+
+.strike{
+    text-decoration: line-through;
+    color: rgba(0,0,0,0.6);
+}
+/* ================= IMAGE AREA ================= */
+
+.image-area{
+    position:absolute;
+    top:15px;
+    left:50%;
+    transform:translateX(-50%);
+    width:220px;
+    height:130px;
+}
+
+.ellipse-img{
+    position:absolute;
+    width:220px;
+    left:0;
+    bottom:0;
+    z-index:1;
+}
+
+.trainer-img{
+    position:absolute;
+    width:160px;
+    height:144px;
+    left:50%;
+    top:0;
+    transform:translateX(-50%);
+    z-index:2;
+}
+
+/* ================= PROFESSIONAL CERTIFICATE ================= */
+
+.certificate-section{
+    width:100%;
+    background:#0064A7;
+    padding:30px 0 60px;
+}
+
+.section-header{
+    width:95%;
+    max-width:1400px;
+    margin:0 auto 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.section-header h2{
+    color:#fff;
+    font-size:24px;
+    font-weight:900;
+    text-align:center;
+}
+
+.section-header a{
+    color:#fff;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:900;
+}
+
+.certificate-grid{
+    width:95%;
+    max-width:1400px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.certificate-card{
+    background:#fff;
+    border-radius:25px;
+    padding:15px;
+    display:flex;
+    flex-direction:column;
+}
+
+.certificate-card img{
+    width:100%;
+    height:193px;
+    object-fit:cover;
+    border-radius:25px;
+}
+
+.certificate-card h3{
+    font-size:18px;
+    font-weight:900;
+    margin:20px 0 15px;
+}
+
+.certificate-card p{
+    font-size:16px;
+    font-weight:600;
+    line-height:25px;
+    min-height:130px;
+}
+
+.certificate-card span{
+    font-size:16px;
+    font-weight:900;
+    margin-top:15px;
+    margin-bottom:20px;
+}
+
+.certificate-card button{
+    width:140px;
+    height:56px;
+    border:none;
+    border-radius:25px;
+    background:#167C41;
+    color:#fff;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+    margin:20px auto 0;
+}
+
+.certificate-card button:hover{
+    background:white;
+    border:#126635 1px solid;
+    color:#000;
+    transition:.3s;
+}
+
+/* Responsive */
+
+@media(max-width:1200px){
+    .certificate-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+    .certificate-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-header{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+}

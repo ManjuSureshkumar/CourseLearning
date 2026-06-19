@@ -1,0 +1,149 @@
+.contact-page{
+    width:100%;
+    padding:50px 0 80px;
+    background:#fff;
+}
+
+/* Contact Heading */
+
+.contact-header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.contact-header h2{
+     
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.contact-header p{
+ 
+    font-size:16px;
+    font-weight:400;
+    line-height:25px;
+    letter-spacing:0.03em;
+    max-width:700px;
+    margin:auto;
+    white-space:nowrap;
+}
+
+/* Contact Card */
+
+.contact-card{
+    width:343px;
+    height:173px;
+    margin:0 auto 60px;
+    border:1px solid #000;
+    border-radius:25px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+}
+
+.contact-card p{
+    font-size:16px;
+    font-weight:600;
+    color:#000;
+}
+
+.contact-card .highlight{
+    color:#0064A7;
+}
+
+.contact-card a{
+    color:#0064A7;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+}
+
+/* Office */
+
+.office-title{
+    text-align:center;
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+.office-grid{
+    width:1174px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.office-card{
+    width:320px;
+    text-align:center;
+}
+
+.office-card img{
+    width:320px;
+    height:284px;
+    object-fit:cover;
+}
+
+.office-card h3{
+    margin-top:20px;
+    font-size:24px;
+    font-weight:600;
+}
+
+/* Origin Section */
+
+.origin-section{
+    max-width:565px;
+    margin:50px auto 0;
+    text-align:center;
+}
+
+.origin-section p{
+    font-size:16px;
+    font-weight:500;
+    line-height:25px;
+    letter-spacing:0.03em;
+}
+
+/* Responsive */
+
+@media(max-width:1200px){
+
+    .office-grid{
+        width:95%;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+
+@media(max-width:768px){
+
+    .contact-header p{
+        font-size:18px;
+        padding:0 20px;
+    }
+
+    .office-card{
+        width:100%;
+    }
+
+    .office-card img{
+        width:100%;
+        height:auto;
+    }
+
+    .origin-section{
+        padding:0 20px;
+    }
+
+    .origin-section p{
+        font-size:18px;
+        line-height:30px;
+    }
+}

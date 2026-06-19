@@ -1,0 +1,248 @@
+.plans-section{
+    width:100%;
+    max-width:1440px;
+    margin:auto;
+    padding:30px 25px 80px; 
+}
+
+.plans-header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.plans-header h2{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:5px;
+}
+
+.plans-header p{
+    font-size:16px;
+    line-height:25px;
+    margin:0 auto;
+    white-space:nowrap;
+}
+
+.plans-container{
+    display:flex;
+    justify-content:center;
+    gap:32px;
+    flex-wrap:wrap;
+}
+
+.planprice-card{
+    width:442px;
+    min-height:656px;
+    background:#fff;
+    border:0.6px solid #000;
+    border-radius:25px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+}
+
+.planprice-header-card{
+    height:160px;
+    background:#0064A7;
+    color:#fff;
+    padding:30px;
+}
+
+.planprice-header-card h3{
+    font-size:18px;
+    font-weight:900;
+    line-height:25px;
+}
+
+.planprice-header-card p{
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+.users{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:18px;
+    font-weight:900;
+}
+
+.users img{
+    width:24px;
+    height:24px;
+    object-fit:contain;
+}
+
+.planprice-content{
+    padding:30px;
+    display:flex;
+    flex-direction:column;
+    flex:1;
+}
+
+.price{
+    font-size:16px;
+    line-height:25px;
+    margin-bottom:25px;
+}
+
+.planprice-btn{
+    width:100%;
+    height:45px;
+    border:none;
+    border-radius:10px;
+    background:#167C41;
+    color:#fff;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+    margin-bottom:25px;
+}
+
+.planprice-btn:hover{
+    background:white;
+    border:#167C41 1px solid;
+    color:#000;
+    transition:.3s;
+}
+.features{
+    list-style:none;
+}
+
+.features li{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    margin-bottom:14px;
+    font-size:16px;
+    line-height:30px;
+}
+
+.features li img{
+    width:24px;
+    height:24px;
+    margin-top:3px;
+    flex-shrink:0;
+}
+
+.trusted-section{
+    width:95%;
+    max-width:1388px;
+    margin:50px auto;
+    padding:25px 30px 35px;
+    background:#167C41;
+    border-radius:25px;
+}
+
+.trusted-section h2{
+    text-align:center;
+    color:#fff;
+    font-size:20px;
+    font-weight:900;
+    line-height:30px;
+    margin-bottom:25px;
+}
+
+.trusted-logos{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:38px;
+    flex-wrap:wrap;
+}
+
+.logo-box{
+    width:189px;
+    height:114px;
+    background:#D9D9D9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.logo-box img{
+    max-width:140px;
+    max-height:100px;
+    object-fit:contain;
+}
+
+@media(max-width:1400px){
+    .planprice-card{
+        width:400px;
+    }
+}
+
+@media(max-width:768px){
+
+    .plans-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .planprice-card{
+        width:95%;
+        max-width:442px;
+    }
+
+    .plans-header h2{
+        font-size:22px;
+    }
+}
+
+.faq-section{
+    width:100%;
+    max-width:1005px;
+    margin:80px auto;
+}
+
+.faq-section h2{
+    text-align:center;
+    font-family:'Montserrat',sans-serif;
+    font-size:20px;
+    font-weight:600;
+    line-height:25px;
+    color:#000;
+    margin-bottom:22px;
+}
+
+.faq-container{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.faq-card{
+    background:rgba(217,217,217,0.45);
+    border-radius:20px;
+    padding:14px 30px;
+    min-height:132px;
+}
+
+.faq-card h3{
+    font-family:'Montserrat',sans-serif;
+    font-size:16px;
+    font-weight:600;
+    line-height:25px;
+    color:#000;
+    margin-bottom:5px;
+}
+
+.faq-card p{
+    font-family:'Montserrat',sans-serif;
+    font-size:14px;
+    font-weight:400;
+    line-height:25px;
+    color:#000;
+}
+
+@media(max-width:1024px){
+
+    .faq-section{
+        width:95%;
+    }
+
+    .faq-card{
+        padding:20px;
+        height:auto;
+    }
+}
